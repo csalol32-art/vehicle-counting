@@ -1,0 +1,10 @@
+ultralytics>=8.0.0
+opencv-python>=4.7.0
+supervision>=0.18.0
+numpy>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+boxmot>=10.0.0          # для готовых трекеров (ByteTrack, DeepSORT, StrongSORT, OC-SORT, BoT-SORT)
